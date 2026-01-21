@@ -1,0 +1,16 @@
+{
+  "name": "jeffweiss",
+  "owner": {
+    "name": "Jeff Weiss"
+  },
+  "plugins": [
+    {
+      "name": "elixir-production",
+      "source": {
+        "source": "github",
+        "repo": "jeffweiss/elixir-production"
+      },
+      "description": "Full suite of agents and skills for building production-quality Elixir"
+    }
+  ]
+}
